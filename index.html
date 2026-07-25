@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tschf.xyz</title>
+    <style>
+        /* Base page styling */
+        body {
+            background-color: #ffffff; /* Page background color */
+            margin: 0;
+            font-family: Arial, sans-serif;
+            
+            /* Responsive centering: This places the container in the exact center
+               of the screen and ensures the page is at least full height. */
+            display: grid;
+            place-items: center;
+            min-height: 100vh;
+        }
+
+        .container {
+            text-align: center;
+            
+            /* Add some padding so the content doesn't touch the edges 
+               of the screen on very small devices. */
+            padding: 20px;
+            
+            /* This is crucial for responsive design: it prevents the 
+               container itself from exceeding the screen width. */
+            box-sizing: border-box;
+            width: 100%;
+        }
+
+        .peace-image {
+            /* === RESPONSIVE MAGIC === */
+            
+            /* This is the key: The image will fill its container up to its
+               original size, but will never be wider than the container. */
+            max-width: 100%;
+            
+            /* Also setting a max-height prevents the image from becoming 
+               too tall and causing vertical scrolling on short, wide screens.
+               'vh' means 'viewport height'. This limit is 80% of the screen height. */
+            max-height: 80vh;
+
+            /* Maintains the image's aspect ratio. */
+            height: auto;
+            
+            /* Removes default space below the image. */
+            display: inline-block; 
+        }
+
+        .site-link {
+            /* Style the text below the image */
+            margin-top: 15px; /* Adjust spacing as needed */
+            font-size: 24px;   /* Your 'reasonable' size */
+            color: #333333;   /* Dark gray */
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Replace 'peace-hand.png' with your actual filename if it's different -->
+        <img src="peace-hand-4.png" alt="Artistic Peace Hand Sign with Paint Splashes" class="peace-image">
+        <p class="site-link">tschf.xyz</p>
+    </div>
+
+</body>
+</html>
